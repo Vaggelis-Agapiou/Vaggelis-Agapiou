@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Vaggelis 👋
+---
+I'm a junior frontend developer from Athens, Greece, focused on building clean and functional web interfaces.
+Currently working as a Web Content Editor at Shopflix, where I deal with large-scale e-commerce data daily — catalog management, data validation, and SEO optimization across thousands of product listings.
 
-<!--
-**Vaggelis-Agapiou/Vaggelis-Agapiou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+🌱 Currently learning
+Deepening my React knowledge and rounding out my frontend skills recently completed a full-stack bootcamp (Angela Yu), an advanced React course (Jonas Schmedtmann), and a dev career accelerator program (DevReady Academy).
+🔨 Building projects with
+React.js JavaScript (ES6+) HTML CSS Tailwind CSS Node.js Git
+🎯 Looking for
+A junior frontend or full-stack developer role where I can contribute to real products, keep growing, and work with a team that cares about quality.
 
-Here are some ideas to get you started:
+---
+Featured Projects 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Call Management Dashboard](https://call-management-dashboard.vercel.app) — Dashboard for managing and rendering a simulated call archive.
+
+[Fast React Pizza](https://fast-react-pizza-nine-lac.vercel.app) — Pizza ordering app with remote API integration, cart management, and order tracking.
+
+---
+How to reach me 📫
+
+[Email](mailto:vaggap73@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vaggelis-agapiou-33472427a/)
