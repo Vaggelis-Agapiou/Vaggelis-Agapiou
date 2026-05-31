@@ -1,7 +1,7 @@
 Hi, I'm Vaggelis 👋
 ---
 I'm a junior frontend developer from Athens, Greece, focused on building clean and functional web interfaces.
-Currently working as a Web Content Editor at Shopflix, where I deal with large-scale e-commerce data daily — catalog management, data validation, and SEO optimization across thousands of product listings.
+Currently working as a Web Content Editor at Shopflix, where I deal with large-scale e-commerce data daily, from catalog management to data validation and SEO optimization across thousands of product listings.
 
 ---
 🌱 Currently learning
