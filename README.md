@@ -6,8 +6,10 @@ Currently working as a Web Content Editor at Shopflix, where I deal with large-s
 ---
 🌱 Currently learning
 Deepening my React knowledge and rounding out my frontend skills recently completed a full-stack bootcamp (Angela Yu), an advanced React course (Jonas Schmedtmann), and a dev career accelerator program (DevReady Academy).
+
 🔨 Building projects with
 React.js JavaScript (ES6+) HTML CSS Tailwind CSS Node.js Git
+
 🎯 Looking for
 A junior frontend or full-stack developer role where I can contribute to real products, keep growing, and work with a team that cares about quality.
 
