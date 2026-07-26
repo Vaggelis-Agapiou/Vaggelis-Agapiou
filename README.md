@@ -20,6 +20,8 @@ Featured Projects 🚀
 
 [Fast React Pizza](https://fast-react-pizza-nine-lac.vercel.app) — Pizza ordering app with remote API integration, cart management, and order tracking.
 
+[The Wild Oasis](https://the-wild-oasis-one-black.vercel.app) — Hotel management dashboard, giving access only to authenticated users to review and manipulate cabins, bookings, settings and other users.
+
 ---
 How to reach me 📫
 
